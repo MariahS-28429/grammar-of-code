@@ -1,0 +1,26 @@
+{
+  "comment_units": 216596,
+  "repository_count": 10,
+  "annotation_sample_units": 200,
+  "included_sample_units": 125,
+  "excluded_sample_units": 75,
+  "sampling_weights": "population units in each repository x position stratum divided by annotated sample units in that stratum",
+  "word_count_rule": "Same regex as profile_corpus.py: Unicode word sequences with internal apostrophes retained; hyphenated compounds split.",
+  "caveats": [
+    "Corpus punctuation is a literal count over all comment-unit text; it includes markup, identifiers, URLs, and code-like material.",
+    "Modal keyword counts are candidate strings, not semantic modality judgments; see modal_keyword_examples.csv.",
+    "Directive marker counts may include a word used in ordinary prose; inspect examples before interpreting them as workflow directives.",
+    "Weighted annotation estimates rely on the sample being random within repository x position strata, as in prepare_annotation_sample.py.",
+    "Annotated-sample cleaned punctuation removes a small set of visible wrappers; raw and cleaned totals are both retained."
+  ],
+  "outputs": [
+    "corpus_by_repository_position.csv",
+    "punctuation_by_repository_position.csv",
+    "directive_markers_by_repository_position.csv",
+    "modal_keywords_by_repository_position.csv",
+    "modal_keyword_examples.csv",
+    "manual_annotation_frequencies.csv",
+    "manual_annotation_crosstabs.csv",
+    "annotated_sample_punctuation.csv"
+  ]
+}

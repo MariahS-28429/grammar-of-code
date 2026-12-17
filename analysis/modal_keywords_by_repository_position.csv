@@ -1,0 +1,1456 @@
+﻿repository,position,file_role,candidate_expression,occurrences,comment_units_with_match,units_with_match_per_1000_units,interpretation
+ALL,all,all,can,5524,5243,24.21,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,could,744,725,3.35,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,may,8996,5345,24.68,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,might,397,390,1.8,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,must,5840,5652,26.09,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,shall,31,27,0.12,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,should,10576,10214,47.16,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,will,2664,2426,11.2,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,would,3578,3321,15.33,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,need to,1598,1548,7.15,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,have to,614,605,2.79,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,probably,96,95,0.44,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,maybe,72,72,0.33,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,perhaps,4,4,0.02,keyword match only; semantic modality is coded in the annotation sample
+ALL,all,all,possibly,78,78,0.36,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,can,248,245,4.87,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,could,35,35,0.7,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,may,123,123,2.45,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,might,24,24,0.48,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,must,701,701,13.94,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,should,921,920,18.3,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,will,193,187,3.72,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,would,96,96,1.91,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,need to,102,102,2.03,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,have to,13,13,0.26,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,probably,2,2,0.04,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,maybe,8,8,0.16,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,all,possibly,13,13,0.26,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,can,162,159,6.16,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,could,28,28,1.08,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,may,96,96,3.72,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,might,16,16,0.62,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,must,475,475,18.39,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,should,87,87,3.37,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,will,105,102,3.95,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,would,25,25,0.97,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,need to,72,72,2.79,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,have to,9,9,0.35,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,probably,1,1,0.04,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,maybe,6,6,0.23,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,other,possibly,12,12,0.46,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,can,86,86,3.52,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,could,7,7,0.29,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,may,27,27,1.1,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,might,8,8,0.33,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,must,226,226,9.24,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,should,834,833,34.07,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,will,88,85,3.48,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,would,71,71,2.9,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,need to,30,30,1.23,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,have to,4,4,0.16,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,probably,1,1,0.04,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,maybe,2,2,0.08,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+ALL,inline,test,possibly,1,1,0.04,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,can,5276,4998,30.05,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,could,709,690,4.15,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,may,8873,5222,31.4,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,might,373,366,2.2,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,must,5139,4951,29.77,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,shall,31,27,0.16,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,should,9655,9294,55.88,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,will,2471,2239,13.46,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,would,3482,3225,19.39,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,need to,1496,1446,8.69,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,have to,601,592,3.56,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,probably,94,93,0.56,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,maybe,64,64,0.38,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,perhaps,4,4,0.02,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,all,possibly,65,65,0.39,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,can,3454,3227,45.47,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,could,535,519,7.31,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,may,5018,3103,43.73,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,might,279,274,3.86,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,must,1681,1612,22.72,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,shall,28,24,0.34,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,should,1251,1173,16.53,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,will,1588,1438,20.26,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,would,2167,1977,27.86,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,need to,1132,1090,15.36,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,have to,347,340,4.79,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,probably,66,65,0.92,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,maybe,48,48,0.68,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,perhaps,4,4,0.06,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,other,possibly,55,55,0.78,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,can,1822,1771,18.57,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,could,174,171,1.79,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,may,3855,2119,22.22,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,might,94,92,0.96,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,must,3458,3339,35.02,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,shall,3,3,0.03,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,should,8404,8121,85.17,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,will,883,801,8.4,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,would,1315,1248,13.09,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,need to,364,356,3.73,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,have to,254,252,2.64,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,probably,28,28,0.29,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,maybe,16,16,0.17,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+ALL,standalone,test,possibly,10,10,0.1,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,can,1191,1139,15.41,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,could,137,135,1.83,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,may,463,447,6.05,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,might,87,86,1.16,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,must,2354,2296,31.07,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,should,4291,4192,56.73,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,will,350,340,4.6,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,would,1103,1041,14.09,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,need to,250,247,3.34,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,have to,76,75,1.01,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,probably,3,3,0.04,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,maybe,5,5,0.07,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,all,possibly,13,13,0.18,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,can,801,765,22.23,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,could,98,97,2.82,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,may,308,296,8.6,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,might,36,36,1.05,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,must,864,853,24.78,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,should,191,181,5.26,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,will,215,209,6.07,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,would,562,528,15.34,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,need to,198,195,5.67,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,have to,30,30,0.87,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,probably,2,2,0.06,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,maybe,5,5,0.15,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,other,possibly,10,10,0.29,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,can,390,374,9.47,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,could,39,38,0.96,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,may,155,151,3.83,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,might,51,50,1.27,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,must,1490,1443,36.56,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,should,4100,4011,101.61,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,will,135,131,3.32,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,would,541,513,13.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,need to,52,52,1.32,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,have to,46,45,1.14,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,probably,1,1,0.03,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,all,test,possibly,3,3,0.08,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,can,103,103,4.13,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,could,15,15,0.6,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,may,63,63,2.53,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,might,8,8,0.32,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,must,591,591,23.72,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,should,474,473,18.99,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,will,66,65,2.61,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,would,54,54,2.17,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,need to,34,34,1.36,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,have to,4,4,0.16,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,all,possibly,3,3,0.12,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,can,72,72,5.15,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,could,13,13,0.93,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,may,48,48,3.43,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,might,4,4,0.29,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,must,437,437,31.25,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,should,23,23,1.64,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,will,42,41,2.93,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,would,16,16,1.14,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,need to,28,28,2.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,have to,2,2,0.14,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,other,possibly,2,2,0.14,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,can,31,31,2.84,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,could,2,2,0.18,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,may,15,15,1.37,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,might,4,4,0.37,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,must,154,154,14.09,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,should,451,450,41.17,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,will,24,24,2.2,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,would,38,38,3.48,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,need to,6,6,0.55,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,have to,2,2,0.18,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,inline,test,possibly,1,1,0.09,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,can,1088,1036,21.15,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,could,122,120,2.45,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,may,400,384,7.84,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,might,79,78,1.59,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,must,1763,1705,34.81,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,should,3817,3719,75.93,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,will,284,275,5.61,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,would,1049,987,20.15,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,need to,216,213,4.35,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,have to,72,71,1.45,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,probably,3,3,0.06,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,maybe,5,5,0.1,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,all,possibly,10,10,0.2,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,can,729,693,33.91,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,could,85,84,4.11,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,may,260,248,12.14,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,might,32,32,1.57,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,must,427,416,20.36,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,should,168,158,7.73,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,will,173,168,8.22,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,would,546,512,25.05,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,need to,170,167,8.17,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,have to,28,28,1.37,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,probably,2,2,0.1,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,maybe,5,5,0.24,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,other,possibly,8,8,0.39,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,can,359,343,12.02,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,could,37,36,1.26,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,may,140,136,4.76,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,might,47,46,1.61,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,must,1336,1289,45.16,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,should,3649,3561,124.76,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,will,111,107,3.75,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,would,503,475,16.64,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,need to,46,46,1.61,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,have to,44,43,1.51,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,probably,1,1,0.04,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+BerriAI/litellm,standalone,test,possibly,2,2,0.07,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,can,17,17,28.57,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,may,4,4,6.72,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,must,2,2,3.36,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,should,43,43,72.27,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,will,11,11,18.49,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,would,1,1,1.68,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,need to,5,5,8.4,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,probably,1,1,1.68,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,can,15,15,37.41,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,may,4,4,9.98,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,must,2,2,4.99,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,should,3,3,7.48,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,will,10,10,24.94,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,would,1,1,2.49,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,need to,5,5,12.47,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,probably,1,1,2.49,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,can,2,2,10.31,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,should,40,40,206.19,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,will,1,1,5.15,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,all,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,should,8,8,39.22,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,probably,1,1,4.9,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,should,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,probably,1,1,6.62,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,should,8,8,150.94,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,can,17,17,43.48,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,may,4,4,10.23,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,must,2,2,5.12,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,should,35,35,89.51,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,will,11,11,28.13,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,would,1,1,2.56,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,need to,5,5,12.79,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,can,15,15,60.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,may,4,4,16.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,must,2,2,8.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,should,3,3,12.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,will,10,10,40.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,would,1,1,4.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,need to,5,5,20.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,can,2,2,14.18,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,should,32,32,226.95,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,will,1,1,7.09,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+Textualize/rich,standalone,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,can,1430,1321,36.74,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,could,171,168,4.67,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,may,7603,4026,111.97,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,might,45,44,1.22,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,must,1444,1402,38.99,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,should,1300,1277,35.52,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,will,248,230,6.4,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,would,1269,1145,31.85,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,need to,152,148,4.12,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,have to,132,130,3.62,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,probably,5,4,0.11,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,maybe,1,1,0.03,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,all,possibly,9,9,0.25,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,can,1077,980,56.26,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,could,143,140,8.04,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,may,4089,2225,127.73,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,might,32,32,1.84,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,must,591,574,32.95,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,should,165,156,8.96,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,will,199,182,10.45,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,would,921,811,46.56,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,need to,125,121,6.95,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,have to,92,90,5.17,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,probably,5,4,0.23,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,maybe,1,1,0.06,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,other,possibly,6,6,0.34,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,can,353,341,18.4,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,could,28,28,1.51,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,may,3514,1801,97.16,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,might,13,12,0.65,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,must,853,828,44.67,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,should,1135,1121,60.48,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,will,49,48,2.59,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,would,348,334,18.02,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,need to,27,27,1.46,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,have to,40,40,2.16,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,all,test,possibly,3,3,0.16,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,can,12,12,1.38,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,could,2,2,0.23,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,may,10,10,1.15,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,must,39,39,4.48,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,should,87,87,9.98,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,will,5,5,0.57,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,would,12,12,1.38,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,need to,2,2,0.23,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,maybe,1,1,0.11,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,can,11,11,2.93,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,could,1,1,0.27,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,may,9,9,2.39,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,must,6,6,1.6,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,should,3,3,0.8,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,will,2,2,0.53,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,would,4,4,1.06,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,need to,1,1,0.27,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,maybe,1,1,0.27,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,can,1,1,0.2,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,could,1,1,0.2,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,may,1,1,0.2,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,must,33,33,6.66,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,should,84,84,16.95,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,will,3,3,0.61,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,would,8,8,1.61,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,need to,1,1,0.2,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,can,1418,1309,48.05,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,could,169,166,6.09,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,may,7593,4016,147.43,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,might,45,44,1.62,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,must,1405,1363,50.04,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,should,1213,1190,43.69,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,will,243,225,8.26,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,would,1257,1133,41.59,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,need to,150,146,5.36,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,have to,132,130,4.77,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,probably,5,4,0.15,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,all,possibly,9,9,0.33,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,can,1066,969,70.94,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,could,142,139,10.18,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,may,4080,2216,162.24,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,might,32,32,2.34,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,must,585,568,41.58,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,should,162,153,11.2,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,will,197,180,13.18,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,would,917,807,59.08,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,need to,124,120,8.79,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,have to,92,90,6.59,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,probably,5,4,0.29,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,other,possibly,6,6,0.44,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,can,352,340,25.03,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,could,27,27,1.99,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,may,3513,1800,132.54,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,might,13,12,0.88,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,must,820,795,58.54,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,should,1051,1037,76.36,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,will,46,45,3.31,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,would,340,326,24.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,need to,26,26,1.91,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,have to,40,40,2.95,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+apache/superset,standalone,test,possibly,3,3,0.22,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,can,110,106,38.83,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,could,11,11,4.03,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,may,32,31,11.36,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,might,3,3,1.1,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,must,39,39,14.29,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,should,42,41,15.02,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,will,57,47,17.22,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,would,71,67,24.54,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,need to,48,48,17.58,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,have to,31,31,11.36,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,probably,1,1,0.37,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,all,possibly,3,3,1.1,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,can,90,87,42.77,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,could,7,7,3.44,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,may,27,26,12.78,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,might,2,2,0.98,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,must,14,14,6.88,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,should,17,16,7.87,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,will,49,39,19.17,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,would,46,44,21.63,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,need to,41,41,20.16,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,have to,19,19,9.34,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,probably,1,1,0.49,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,other,possibly,3,3,1.47,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,can,20,19,27.3,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,could,4,4,5.75,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,may,5,5,7.18,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,might,1,1,1.44,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,must,25,25,35.92,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,should,25,25,35.92,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,will,8,8,11.49,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,would,25,23,33.05,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,need to,7,7,10.06,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,have to,12,12,17.24,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,all,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,can,7,7,5.56,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,may,2,2,1.59,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,might,1,1,0.79,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,must,1,1,0.79,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,should,5,5,3.97,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,will,3,3,2.38,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,would,1,1,0.79,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,need to,3,3,2.38,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,all,possibly,3,3,2.38,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,can,6,6,6.31,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,may,1,1,1.05,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,should,1,1,1.05,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,will,1,1,1.05,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,would,1,1,1.05,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,need to,3,3,3.15,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,other,possibly,3,3,3.15,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,can,1,1,3.24,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,may,1,1,3.24,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,might,1,1,3.24,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,must,1,1,3.24,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,should,4,4,12.94,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,will,2,2,6.47,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,can,103,99,67.35,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,could,11,11,7.48,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,may,30,29,19.73,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,might,2,2,1.36,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,must,38,38,25.85,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,should,37,36,24.49,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,will,54,44,29.93,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,would,70,66,44.9,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,need to,45,45,30.61,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,have to,31,31,21.09,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,probably,1,1,0.68,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,can,84,81,74.79,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,could,7,7,6.46,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,may,26,25,23.08,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,might,2,2,1.85,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,must,14,14,12.93,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,should,16,15,13.85,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,will,48,38,35.09,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,would,45,43,39.7,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,need to,38,38,35.09,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,have to,19,19,17.54,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,probably,1,1,0.92,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,can,19,18,46.51,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,could,4,4,10.34,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,may,4,4,10.34,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,must,24,24,62.02,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,should,21,21,54.26,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,will,6,6,15.5,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,would,25,23,59.43,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,need to,7,7,18.09,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,have to,12,12,31.01,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+gradio-app/gradio,standalone,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,can,26,24,17.3,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,could,4,4,2.88,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,may,64,33,23.79,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,might,4,4,2.88,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,must,7,7,5.05,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,should,107,106,76.42,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,will,12,11,7.93,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,would,5,5,3.6,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,need to,1,1,0.72,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,maybe,1,1,0.72,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,can,22,21,27.06,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,could,4,4,5.15,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,may,32,17,21.91,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,might,3,3,3.87,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,must,6,6,7.73,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,should,13,13,16.75,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,will,10,9,11.6,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,would,1,1,1.29,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,need to,1,1,1.29,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,maybe,1,1,1.29,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,can,4,3,4.91,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,may,32,16,26.19,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,might,1,1,1.64,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,must,1,1,1.64,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,should,94,93,152.21,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,will,2,2,3.27,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,would,4,4,6.55,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,all,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,can,2,2,7.58,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,must,1,1,3.79,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,should,21,21,79.55,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,will,5,4,15.15,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,can,2,2,14.81,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,must,1,1,7.41,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,should,2,2,14.81,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,will,4,3,22.22,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,should,19,19,147.29,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,will,1,1,7.75,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,can,24,22,19.59,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,could,4,4,3.56,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,may,64,33,29.39,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,might,4,4,3.56,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,must,6,6,5.34,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,should,86,85,75.69,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,will,7,7,6.23,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,would,5,5,4.45,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,need to,1,1,0.89,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,maybe,1,1,0.89,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,can,20,19,29.64,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,could,4,4,6.24,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,may,32,17,26.52,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,might,3,3,4.68,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,must,5,5,7.8,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,should,11,11,17.16,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,will,6,6,9.36,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,would,1,1,1.56,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,need to,1,1,1.56,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,maybe,1,1,1.56,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,can,4,3,6.22,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,may,32,16,33.2,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,might,1,1,2.07,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,must,1,1,2.07,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,should,75,74,153.53,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,will,1,1,2.07,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,would,4,4,8.3,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+huggingface/smolagents,standalone,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,can,1705,1626,25.65,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,could,269,256,4.04,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,may,503,484,7.64,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,might,194,191,3.01,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,must,995,932,14.7,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,shall,29,25,0.39,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,should,3388,3193,50.38,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,will,1423,1261,19.89,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,would,465,426,6.72,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,need to,755,722,11.39,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,have to,176,174,2.75,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,probably,63,63,0.99,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,maybe,31,31,0.49,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,perhaps,3,3,0.05,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,all,possibly,29,29,0.46,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,can,1029,961,31.92,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,could,225,213,7.07,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,may,412,395,13.12,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,might,165,162,5.38,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,must,498,461,15.31,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,shall,28,24,0.8,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,should,703,657,21.82,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,will,869,773,25.67,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,would,304,273,9.07,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,need to,561,534,17.74,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,have to,133,131,4.35,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,probably,46,46,1.53,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,maybe,21,21,0.7,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,perhaps,3,3,0.1,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,other,possibly,27,27,0.9,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,can,676,665,19.99,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,could,44,43,1.29,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,may,91,89,2.67,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,might,29,29,0.87,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,must,497,471,14.16,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,shall,1,1,0.03,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,should,2685,2536,76.22,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,will,554,488,14.67,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,would,161,153,4.6,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,need to,194,188,5.65,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,have to,43,43,1.29,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,probably,17,17,0.51,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,maybe,10,10,0.3,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,all,test,possibly,2,2,0.06,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,can,108,105,9.08,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,could,17,17,1.47,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,may,43,43,3.72,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,might,15,15,1.3,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,must,58,58,5.01,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,should,296,296,25.58,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,will,102,98,8.47,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,would,28,28,2.42,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,need to,61,61,5.27,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,have to,8,8,0.69,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,probably,1,1,0.09,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,maybe,4,4,0.35,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,all,possibly,5,5,0.43,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,can,67,64,12.93,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,could,14,14,2.83,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,may,35,35,7.07,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,might,12,12,2.42,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,must,29,29,5.86,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,should,54,54,10.91,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,will,53,52,10.5,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,would,4,4,0.81,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,need to,39,39,7.88,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,have to,6,6,1.21,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,maybe,3,3,0.61,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,other,possibly,5,5,1.01,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,can,41,41,6.19,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,could,3,3,0.45,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,may,8,8,1.21,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,might,3,3,0.45,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,must,29,29,4.38,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,should,242,242,36.56,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,will,49,46,6.95,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,would,24,24,3.63,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,need to,22,22,3.32,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,have to,2,2,0.3,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,probably,1,1,0.15,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,maybe,1,1,0.15,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,can,1597,1521,29.36,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,could,252,239,4.61,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,may,460,441,8.51,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,might,179,176,3.4,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,must,937,874,16.87,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,shall,29,25,0.48,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,should,3092,2897,55.91,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,will,1321,1163,22.45,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,would,437,398,7.68,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,need to,694,661,12.76,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,have to,168,166,3.2,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,probably,62,62,1.2,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,maybe,27,27,0.52,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,perhaps,3,3,0.06,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,all,possibly,24,24,0.46,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,can,962,897,35.65,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,could,211,199,7.91,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,may,377,360,14.31,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,might,153,150,5.96,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,must,469,432,17.17,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,shall,28,24,0.95,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,should,649,603,23.97,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,will,816,721,28.66,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,would,300,269,10.69,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,need to,522,495,19.68,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,have to,127,125,4.97,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,probably,46,46,1.83,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,maybe,18,18,0.72,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,perhaps,3,3,0.12,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,other,possibly,22,22,0.87,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,can,635,624,23.41,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,could,41,40,1.5,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,may,83,81,3.04,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,might,26,26,0.98,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,must,468,442,16.58,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,shall,1,1,0.04,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,should,2443,2294,86.06,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,will,505,442,16.58,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,would,137,129,4.84,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,need to,172,166,6.23,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,have to,41,41,1.54,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,probably,16,16,0.6,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,maybe,9,9,0.34,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+odoo/odoo,standalone,test,possibly,2,2,0.08,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,can,39,37,42.82,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,could,2,2,2.31,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,may,16,14,16.2,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,might,9,9,10.42,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,must,24,24,27.78,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,should,26,23,26.62,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,will,31,27,31.25,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,would,13,13,15.05,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,need to,14,12,13.89,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,have to,2,2,2.31,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,probably,1,1,1.16,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,all,possibly,1,1,1.16,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,can,31,29,77.13,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,could,2,2,5.32,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,may,14,12,31.91,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,might,9,9,23.94,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,must,7,7,18.62,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,should,11,10,26.6,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,will,27,24,63.83,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,would,12,12,31.91,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,need to,11,9,23.94,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,have to,2,2,5.32,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,probably,1,1,2.66,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,other,possibly,1,1,2.66,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,can,8,8,16.39,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,may,2,2,4.1,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,must,17,17,34.84,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,should,15,13,26.64,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,will,4,3,6.15,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,would,1,1,2.05,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,need to,3,3,6.15,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,all,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,should,1,1,16.67,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,should,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,should,1,1,58.82,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,can,39,37,46.02,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,could,2,2,2.49,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,may,16,14,17.41,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,might,9,9,11.19,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,must,24,24,29.85,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,should,25,22,27.36,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,will,31,27,33.58,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,would,13,13,16.17,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,need to,14,12,14.93,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,have to,2,2,2.49,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,probably,1,1,1.24,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,all,possibly,1,1,1.24,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,can,31,29,87.09,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,could,2,2,6.01,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,may,14,12,36.04,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,might,9,9,27.03,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,must,7,7,21.02,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,should,11,10,30.03,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,will,27,24,72.07,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,would,12,12,36.04,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,need to,11,9,27.03,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,have to,2,2,6.01,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,probably,1,1,3.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,other,possibly,1,1,3.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,can,8,8,16.99,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,may,2,2,4.25,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,must,17,17,36.09,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,should,14,12,25.48,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,will,4,3,6.37,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,would,1,1,2.12,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,need to,3,3,6.37,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/click,standalone,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,can,30,28,53.95,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,could,1,1,1.93,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,may,13,13,25.05,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,might,4,4,7.71,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,must,7,6,11.56,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,should,35,35,67.44,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,will,16,15,28.9,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,would,3,3,5.78,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,probably,1,1,1.93,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,can,23,21,59.66,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,could,1,1,2.84,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,may,13,13,36.93,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,might,4,4,11.36,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,must,7,6,17.05,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,should,21,21,59.66,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,will,11,10,28.41,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,would,3,3,8.52,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,probably,1,1,2.84,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,can,7,7,41.92,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,should,14,14,83.83,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,will,5,5,29.94,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,all,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,should,2,2,13.89,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,should,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,should,2,2,100.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,can,30,28,74.67,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,could,1,1,2.67,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,may,13,13,34.67,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,might,4,4,10.67,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,must,7,6,16.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,should,33,33,88.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,will,16,15,40.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,would,3,3,8.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,probably,1,1,2.67,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,can,23,21,92.11,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,could,1,1,4.39,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,may,13,13,57.02,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,might,4,4,17.54,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,must,7,6,26.32,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,should,21,21,92.11,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,will,11,10,43.86,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,would,3,3,13.16,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,probably,1,1,4.39,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,can,7,7,47.62,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,should,12,12,81.63,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,will,5,5,34.01,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pallets/flask,standalone,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,can,954,923,25.19,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,could,145,144,3.93,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,may,292,287,7.83,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,might,49,47,1.28,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,must,963,939,25.63,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,shall,2,2,0.05,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,should,1318,1278,34.88,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,will,490,462,12.61,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,would,648,620,16.92,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,need to,364,357,9.74,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,have to,197,193,5.27,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,probably,20,20,0.55,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,maybe,34,34,0.93,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,perhaps,1,1,0.03,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,all,possibly,23,23,0.63,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,can,515,494,47.52,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,could,80,80,7.7,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,may,209,205,19.72,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,might,42,40,3.85,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,must,162,159,15.3,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,should,202,191,18.37,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,will,281,266,25.59,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,would,342,329,31.65,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,need to,253,248,23.86,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,have to,80,77,7.41,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,probably,9,9,0.87,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,maybe,26,26,2.5,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,perhaps,1,1,0.1,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,other,possibly,20,20,1.92,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,can,439,429,16.35,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,could,65,64,2.44,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,may,83,82,3.12,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,might,7,7,0.27,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,must,801,780,29.73,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,shall,2,2,0.08,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,should,1116,1087,41.43,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,will,209,196,7.47,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,would,306,291,11.09,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,need to,111,109,4.15,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,have to,117,116,4.42,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,probably,11,11,0.42,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,maybe,8,8,0.3,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,all,test,possibly,3,3,0.11,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,can,15,15,5.04,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,could,1,1,0.34,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,may,5,5,1.68,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,must,11,11,3.69,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,should,27,27,9.06,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,will,12,12,4.03,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,would,1,1,0.34,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,need to,2,2,0.67,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,have to,1,1,0.34,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,maybe,3,3,1.01,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,all,possibly,2,2,0.67,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,can,3,3,1.9,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,may,3,3,1.9,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,must,2,2,1.27,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,should,4,4,2.54,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,will,3,3,1.9,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,need to,1,1,0.63,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,have to,1,1,0.63,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,maybe,2,2,1.27,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,other,possibly,2,2,1.27,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,can,12,12,8.56,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,could,1,1,0.71,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,may,2,2,1.43,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,must,9,9,6.42,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,should,23,23,16.41,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,will,9,9,6.42,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,would,1,1,0.71,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,need to,1,1,0.71,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,maybe,1,1,0.71,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,can,939,908,26.98,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,could,144,143,4.25,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,may,287,282,8.38,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,might,49,47,1.4,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,must,952,928,27.57,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,shall,2,2,0.06,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,should,1291,1251,37.17,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,will,478,450,13.37,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,would,647,619,18.39,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,need to,362,355,10.55,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,have to,196,192,5.7,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,probably,20,20,0.59,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,maybe,31,31,0.92,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,perhaps,1,1,0.03,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,all,possibly,21,21,0.62,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,can,512,491,55.68,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,could,80,80,9.07,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,may,206,202,22.91,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,might,42,40,4.54,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,must,160,157,17.8,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,should,198,187,21.21,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,will,278,263,29.83,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,would,342,329,37.31,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,need to,252,247,28.01,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,have to,79,76,8.62,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,probably,9,9,1.02,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,maybe,24,24,2.72,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,perhaps,1,1,0.11,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,other,possibly,18,18,2.04,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,can,427,417,16.79,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,could,64,63,2.54,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,may,81,80,3.22,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,might,7,7,0.28,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,must,792,771,31.04,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,shall,2,2,0.08,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,should,1093,1064,42.84,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,will,200,187,7.53,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,would,305,290,11.68,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,need to,110,108,4.35,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,have to,117,116,4.67,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,probably,11,11,0.44,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,maybe,7,7,0.28,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+pandas-dev/pandas,standalone,test,possibly,3,3,0.12,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,can,22,22,34.65,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,could,4,4,6.3,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,may,6,6,9.45,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,might,2,2,3.15,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,must,5,5,7.87,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,should,26,26,40.94,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,will,26,22,34.65,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,need to,9,8,12.6,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,probably,1,1,1.57,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,can,13,13,25.49,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,could,3,3,5.88,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,may,6,6,11.76,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,might,2,2,3.92,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,must,5,5,9.8,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,should,12,12,23.53,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,will,22,18,35.29,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,need to,9,8,15.69,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,probably,1,1,1.96,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,can,9,9,72.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,could,1,1,8.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,should,14,14,112.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,will,4,4,32.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,all,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,can,1,1,6.02,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,should,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,can,1,1,6.67,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,should,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,can,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,could,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,should,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,will,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,inline,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,can,21,21,44.78,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,could,4,4,8.53,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,may,6,6,12.79,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,might,2,2,4.26,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,must,5,5,10.66,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,should,26,26,55.44,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,will,26,22,46.91,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,need to,9,8,17.06,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,probably,1,1,2.13,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,all,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,can,12,12,33.33,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,could,3,3,8.33,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,may,6,6,16.67,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,might,2,2,5.56,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,must,5,5,13.89,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,should,12,12,33.33,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,will,22,18,50.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,need to,9,8,22.22,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,probably,1,1,2.78,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,other,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,can,9,9,82.57,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,could,1,1,9.17,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,may,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,might,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,must,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,shall,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,should,14,14,128.44,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,will,4,4,36.7,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,would,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,need to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,have to,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,probably,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,maybe,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,perhaps,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample
+psf/requests,standalone,test,possibly,0,0,0.0,keyword match only; semantic modality is coded in the annotation sample

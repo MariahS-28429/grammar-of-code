@@ -1,0 +1,16 @@
+# Downloaded source archives
+source_archives/
+
+# Large generated datasets
+raw_comment_tokens.csv
+comment_units.csv
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables
+.env
+~$*

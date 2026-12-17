@@ -1,0 +1,95 @@
+﻿field_1,label_1,field_2,label_2,sample_count,weighted_estimated_units,weighted_percent_among_included
+sentence_form,complete sentence,communicative_function,explanation/description,19,18366.1,11.06
+sentence_form,complete sentence,communicative_function,instruction,1,1157.0,0.7
+sentence_form,complete sentence,communicative_function,rationale,5,8840.3,5.32
+sentence_form,complete sentence,communicative_function,task/reminder,2,5207.7,3.13
+sentence_form,complete sentence,communicative_function,warning/constraint,4,5162.8,3.11
+sentence_form,fragment,communicative_function,explanation/description,23,20497.6,12.34
+sentence_form,fragment,communicative_function,other/unclear,13,8409.1,5.06
+sentence_form,fragment,communicative_function,rationale,1,147.0,0.09
+sentence_form,fragment,communicative_function,warning/constraint,5,1386.6,0.83
+sentence_form,imperative,communicative_function,instruction,41,81141.9,48.85
+sentence_form,imperative,communicative_function,rationale,1,1157.0,0.7
+sentence_form,other/ambiguous,communicative_function,explanation/description,3,2799.0,1.68
+sentence_form,other/ambiguous,communicative_function,instruction,2,119.5,0.07
+sentence_form,other/ambiguous,communicative_function,other/unclear,3,8277.9,4.98
+sentence_form,other/ambiguous,communicative_function,warning/constraint,2,3446.0,2.07
+sentence_form,complete sentence,person_or_subject,first person,5,9769.4,5.88
+sentence_form,complete sentence,person_or_subject,impersonal/passive,6,10346.9,6.23
+sentence_form,complete sentence,person_or_subject,third person,18,15022.1,9.04
+sentence_form,complete sentence,person_or_subject,unclear/mixed,2,3595.5,2.16
+sentence_form,fragment,person_or_subject,impersonal/passive,5,2963.0,1.78
+sentence_form,fragment,person_or_subject,omitted/implicit,7,648.2,0.39
+sentence_form,fragment,person_or_subject,unclear/mixed,30,26829.1,16.15
+sentence_form,imperative,person_or_subject,omitted/implicit,42,82298.9,49.54
+sentence_form,other/ambiguous,person_or_subject,omitted/implicit,1,39.1,0.02
+sentence_form,other/ambiguous,person_or_subject,third person,2,6089.6,3.67
+sentence_form,other/ambiguous,person_or_subject,unclear/mixed,7,8513.7,5.13
+sentence_form,complete sentence,modality_expression,none,18,22635.7,13.63
+sentence_form,complete sentence,modality_expression,obligation,6,9558.8,5.75
+sentence_form,complete sentence,modality_expression,possibility/ability,5,3134.7,1.89
+sentence_form,complete sentence,modality_expression,prediction/intention,1,39.1,0.02
+sentence_form,complete sentence,modality_expression,uncertainty/probability,1,3365.6,2.03
+sentence_form,fragment,modality_expression,none,36,30057.7,18.09
+sentence_form,fragment,modality_expression,obligation,5,235.6,0.14
+sentence_form,fragment,modality_expression,possibility/ability,1,147.0,0.09
+sentence_form,imperative,modality_expression,none,39,77020.6,46.37
+sentence_form,imperative,modality_expression,possibility/ability,2,97.0,0.06
+sentence_form,imperative,modality_expression,prediction/intention,1,5181.3,3.12
+sentence_form,other/ambiguous,modality_expression,none,8,14481.6,8.72
+sentence_form,other/ambiguous,modality_expression,obligation,1,80.4,0.05
+sentence_form,other/ambiguous,modality_expression,possibility/ability; obligation,1,80.4,0.05
+communicative_function,explanation/description,person_or_subject,first person,2,3404.7,2.05
+communicative_function,explanation/description,person_or_subject,impersonal/passive,7,8147.1,4.9
+communicative_function,explanation/description,person_or_subject,omitted/implicit,3,383.9,0.23
+communicative_function,explanation/description,person_or_subject,third person,14,11482.8,6.91
+communicative_function,explanation/description,person_or_subject,unclear/mixed,19,18244.2,10.98
+communicative_function,instruction,person_or_subject,first person,1,1157.0,0.7
+communicative_function,instruction,person_or_subject,omitted/implicit,42,81181.0,48.87
+communicative_function,instruction,person_or_subject,unclear/mixed,1,80.4,0.05
+communicative_function,other/unclear,person_or_subject,omitted/implicit,1,147.0,0.09
+communicative_function,other/unclear,person_or_subject,unclear/mixed,15,16540.0,9.96
+communicative_function,rationale,person_or_subject,impersonal/passive,1,147.0,0.09
+communicative_function,rationale,person_or_subject,omitted/implicit,1,1157.0,0.7
+communicative_function,rationale,person_or_subject,third person,4,6116.3,3.68
+communicative_function,rationale,person_or_subject,unclear/mixed,1,2724.0,1.64
+communicative_function,task/reminder,person_or_subject,first person,2,5207.7,3.13
+communicative_function,warning/constraint,person_or_subject,impersonal/passive,3,5015.8,3.02
+communicative_function,warning/constraint,person_or_subject,omitted/implicit,3,117.3,0.07
+communicative_function,warning/constraint,person_or_subject,third person,2,3512.6,2.11
+communicative_function,warning/constraint,person_or_subject,unclear/mixed,3,1349.7,0.81
+communicative_function,explanation/description,modality_expression,none,39,38080.2,22.92
+communicative_function,explanation/description,modality_expression,obligation,2,26.4,0.02
+communicative_function,explanation/description,modality_expression,possibility/ability,2,151.4,0.09
+communicative_function,explanation/description,modality_expression,prediction/intention,1,39.1,0.02
+communicative_function,explanation/description,modality_expression,uncertainty/probability,1,3365.6,2.03
+communicative_function,instruction,modality_expression,none,39,75902.7,45.69
+communicative_function,instruction,modality_expression,obligation,1,1157.0,0.7
+communicative_function,instruction,modality_expression,possibility/ability,2,97.0,0.06
+communicative_function,instruction,modality_expression,possibility/ability; obligation,1,80.4,0.05
+communicative_function,instruction,modality_expression,prediction/intention,1,5181.3,3.12
+communicative_function,other/unclear,modality_expression,none,16,16687.0,10.05
+communicative_function,rationale,modality_expression,none,2,3648.4,2.2
+communicative_function,rationale,modality_expression,obligation,1,3365.6,2.03
+communicative_function,rationale,modality_expression,possibility/ability,4,3130.3,1.88
+communicative_function,task/reminder,modality_expression,none,2,5207.7,3.13
+communicative_function,warning/constraint,modality_expression,none,3,4669.6,2.81
+communicative_function,warning/constraint,modality_expression,obligation,8,5325.8,3.21
+person_or_subject,first person,modality_expression,none,2,5207.7,3.13
+person_or_subject,first person,modality_expression,obligation,1,1157.0,0.7
+person_or_subject,first person,modality_expression,prediction/intention,1,39.1,0.02
+person_or_subject,first person,modality_expression,uncertainty/probability,1,3365.6,2.03
+person_or_subject,impersonal/passive,modality_expression,none,5,8028.8,4.83
+person_or_subject,impersonal/passive,modality_expression,obligation,4,5021.8,3.02
+person_or_subject,impersonal/passive,modality_expression,possibility/ability,2,259.3,0.16
+person_or_subject,omitted/implicit,modality_expression,none,44,77590.6,46.71
+person_or_subject,omitted/implicit,modality_expression,obligation,3,117.3,0.07
+person_or_subject,omitted/implicit,modality_expression,possibility/ability,2,97.0,0.06
+person_or_subject,omitted/implicit,modality_expression,prediction/intention,1,5181.3,3.12
+person_or_subject,third person,modality_expression,none,15,17427.3,10.49
+person_or_subject,third person,modality_expression,obligation,2,3386.0,2.04
+person_or_subject,third person,modality_expression,possibility/ability,3,298.4,0.18
+person_or_subject,unclear/mixed,modality_expression,none,35,35941.2,21.64
+person_or_subject,unclear/mixed,modality_expression,obligation,2,192.7,0.12
+person_or_subject,unclear/mixed,modality_expression,possibility/ability,1,2724.0,1.64
+person_or_subject,unclear/mixed,modality_expression,possibility/ability; obligation,1,80.4,0.05
